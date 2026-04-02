@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="115" fill="#000000"/>
+  <!-- Outer ring - orange -->
+  <circle cx="256" cy="256" r="190" fill="none" stroke="rgba(255,149,0,0.2)" stroke-width="28"/>
+  <path d="M 256 66 A 190 190 0 1 1 255.9 66" fill="none" stroke="#FF9500" stroke-width="28" stroke-linecap="round" stroke-dasharray="1194" stroke-dashoffset="240" transform="rotate(-90 256 256)"/>
+  <!-- Middle ring - green -->
+  <circle cx="256" cy="256" r="148" fill="none" stroke="rgba(48,209,88,0.2)" stroke-width="28"/>
+  <path d="M 256 108 A 148 148 0 1 1 255.9 108" fill="none" stroke="#30D158" stroke-width="28" stroke-linecap="round" stroke-dasharray="930" stroke-dashoffset="186" transform="rotate(-90 256 256)"/>
+  <!-- Inner ring - blue -->
+  <circle cx="256" cy="256" r="106" fill="none" stroke="rgba(10,132,255,0.2)" stroke-width="28"/>
+  <path d="M 256 150 A 106 106 0 1 1 255.9 150" fill="none" stroke="#0A84FF" stroke-width="28" stroke-linecap="round" stroke-dasharray="666" stroke-dashoffset="133" transform="rotate(-90 256 256)"/>
+  <!-- M letter center -->
+  <text x="256" y="278" font-family="-apple-system, SF Pro Display, system-ui" font-size="72" font-weight="800" fill="white" text-anchor="middle" letter-spacing="-3">M</text>
+</svg>
