@@ -2,14 +2,15 @@
   "name": "MassUp — Prise de masse",
   "short_name": "MassUp",
   "description": "Ton app de prise de masse personnelle",
-  "start_url": "/",
+  "start_url": "/prise-de-masse-app/",
+  "scope": "/prise-de-masse-app/",
   "display": "standalone",
   "background_color": "#000000",
   "theme_color": "#000000",
   "orientation": "portrait",
   "icons": [
     {
-      "src": "icon.svg",
+      "src": "./icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"
